@@ -1,0 +1,75 @@
+{
+  "schema_version": 2,
+  "entries": [
+    {
+      "rule_id": "call-without-context",
+      "path": "filesystem/crash_test.go",
+      "message_key": "call-without-context",
+      "source_fingerprint": "3ff95e55c78bbf79e07617dbb73d79e7c9e55a21e406531ffd1e2290fdbb38bc",
+      "count": 1
+    },
+    {
+      "rule_id": "call-without-context",
+      "path": "filesystem/crash_test.go",
+      "message_key": "call-without-context",
+      "source_fingerprint": "c9164f49b7acb47c13d69441789e7b0e42b13f349f34ac5ce6c11c8e7ca2abb9",
+      "count": 1
+    },
+    {
+      "rule_id": "call-without-context",
+      "path": "filesystem/crash_test.go",
+      "message_key": "call-without-context",
+      "source_fingerprint": "fec893caeb7e83697bd1337cc757a1f33d1d850ca480a99d84ad7b73b0655415",
+      "count": 1
+    },
+    {
+      "rule_id": "resource-not-closed",
+      "path": "filesystem/store_internal_test.go",
+      "message_key": "resource-not-closed",
+      "source_fingerprint": "193ebcaa567de2ba0deffe77072119219bbceacbcc66f37b7326d6aecee82668",
+      "count": 1
+    },
+    {
+      "rule_id": "resource-not-closed",
+      "path": "filesystem/store_internal_test.go",
+      "message_key": "resource-not-closed",
+      "source_fingerprint": "cb5c03b60493ddba04d4f0712d7f2f86fa363e48c3baf7d2a51e047a41a3dbbf",
+      "count": 1
+    },
+    {
+      "rule_id": "nil-flow",
+      "path": "legacy_fixture_test.go",
+      "message_key": "nil-dereference",
+      "source_fingerprint": "f9803d9563188e4b8cf36b3dd6824b7331303c10fc2e28ea273aa489fa59e287",
+      "count": 1
+    },
+    {
+      "rule_id": "nil-flow",
+      "path": "memory/store_internal_test.go",
+      "message_key": "nil-field-access",
+      "source_fingerprint": "a9e84084f9d27d381329a556e8a1eb867b143194137bd0687e5f7913a560cc4a",
+      "count": 1
+    },
+    {
+      "rule_id": "missing-enum-switch-case",
+      "path": "store.go",
+      "message_key": "missing-cases",
+      "source_fingerprint": "142f883cf962ea43dabc71712d70408248c9cbf79b7f762a8c34a098410f308f",
+      "count": 1
+    },
+    {
+      "rule_id": "missing-enum-switch-case",
+      "path": "store.go",
+      "message_key": "missing-cases",
+      "source_fingerprint": "f5f33bca8ea95a30e5f0536311b45d9742af58cc5db2931530b9b0110e30855e",
+      "count": 1
+    },
+    {
+      "rule_id": "sentinel-error-comparison",
+      "path": "trie.go",
+      "message_key": "sentinel-comparison",
+      "source_fingerprint": "7b4cf124e5fbbed45dfc41bb3602d9d497661ef8f4202fb3172a13fe5c07d089",
+      "count": 1
+    }
+  ]
+}
