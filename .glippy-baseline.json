@@ -51,6 +51,41 @@
       "count": 1
     },
     {
+      "rule_id": "context/no-stored-context",
+      "path": "multiproof.go",
+      "message_key": "nostoredcontext",
+      "source_fingerprint": "b0042264cdb004c57ea42e828bdaacf6a4684604ffa1c26fdd941a3d5775a68d",
+      "count": 1
+    },
+    {
+      "rule_id": "context/no-background",
+      "path": "node.go",
+      "message_key": "nobackground",
+      "source_fingerprint": "bdef78a502537b4c5b2c838e1725f636fc003a540ca96045a7bc1edde62c3c53",
+      "count": 1
+    },
+    {
+      "rule_id": "context/no-stored-context",
+      "path": "node.go",
+      "message_key": "nostoredcontext",
+      "source_fingerprint": "f2d48be7dae189363ea8441f9c72c1797077e00f145561c123290cd8d421b8f2",
+      "count": 1
+    },
+    {
+      "rule_id": "context/no-stored-context",
+      "path": "rangeproof.go",
+      "message_key": "nostoredcontext",
+      "source_fingerprint": "37bc5c15b9af6331f53efae6c81e56099293b0cf7ef58e06e959aba6730fc419",
+      "count": 1
+    },
+    {
+      "rule_id": "context/no-stored-context",
+      "path": "reachability.go",
+      "message_key": "nostoredcontext",
+      "source_fingerprint": "f51135f73295646e6a6fea12103eaa5f6fa3309865f16f59fde194df1093ab50",
+      "count": 1
+    },
+    {
       "rule_id": "missing-enum-switch-case",
       "path": "store.go",
       "message_key": "missing-cases",
@@ -62,6 +97,20 @@
       "path": "store.go",
       "message_key": "missing-cases",
       "source_fingerprint": "f5f33bca8ea95a30e5f0536311b45d9742af58cc5db2931530b9b0110e30855e",
+      "count": 1
+    },
+    {
+      "rule_id": "context/no-background",
+      "path": "trie.go",
+      "message_key": "nobackground",
+      "source_fingerprint": "d72c3005f64ffc559afc93a6ea7470d92a8108b05f290b015b80b020e39dfde5",
+      "count": 1
+    },
+    {
+      "rule_id": "context/no-stored-context",
+      "path": "trie.go",
+      "message_key": "nostoredcontext",
+      "source_fingerprint": "4894a538abb1e51d8a6829c3edb4a5ca277091dc741cb8ad1f170fd9e8e64d9e",
       "count": 1
     },
     {
