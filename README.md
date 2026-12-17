@@ -103,23 +103,14 @@ the [changelog](CHANGELOG.md), and the [license](LICENSE). The
 [specification decision register](docs/specification-decisions.md) defines the
 audited conformance boundary and known peer divergences.
 
-For ecosystem-wide package selection and ownership conventions, see the
-[versioned Golib ecosystem index](https://github.com/faustbrian/go-library-tools/blob/v1.8.4/docs/ecosystem/README.md)
-and its [Domain utilities family](https://github.com/faustbrian/go-library-tools/blob/v1.8.4/docs/ecosystem/design-language.md#package-families-and-selection).
-
 ## Development
 
 Use Go 1.27.2 for development; the public minimum remains Go 1.27.0.
-`GOWORK=off go test ./...` runs deterministic tests and fuzz seeds. With the
-checksum-verified public `golib` v2.1.1 release, `make check` and `make ci` run
-bounded local checks, including a named filesystem concurrency assertion.
-No external services or test tags are declared. Base-free local checks do not
-run active fuzz; choose a focused 2s target explicitly, or use changed-source CI's
-selected smoke. Optional one-package mutation and the peer harness prerequisites
-are documented in [CONTRIBUTING.md](CONTRIBUTING.md#verification).
-Use `make check-full` for the original full campaigns and online specification
-validation before relevant encoding, commitment, proof or storage qualification;
-ordinary scheduled CI remains bounded.
+`GOWORK=off go test ./...` runs deterministic tests and fuzz seeds.
+`scripts/check.sh` runs the same checks as CI. No external services or test
+tags are declared. Choose a focused 2s fuzz target explicitly for active
+fuzzing. The peer harness prerequisites are documented in
+[CONTRIBUTING.md](CONTRIBUTING.md#verification).
 
 ## License
 
