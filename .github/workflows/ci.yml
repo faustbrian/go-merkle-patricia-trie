@@ -30,7 +30,7 @@ jobs:
       - name: Geth interoperability
         env:
           GOWORK: 'off'
-        run: go test -modfile=go.interop.mod -tags=interoperability -run '^TestGeth' -count=1 ./_interop
+        run: go test -modfile=go.interop.mod -tags=interoperability -run '^TestGeth(StateAndStorageTrieProfiles|EIP1186AccountAndStorageProofs|TransactionAndReceiptRoots|RawTrieDifferentialMutationTrace|SecureTrieDifferentialMutationTrace|AcceptsGeneratedRawRangeProof)$' -count=1 ./_interop
       - name: Fuzz smoke
         run: |
           for target in \
