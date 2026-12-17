@@ -2,7 +2,15 @@
 
 All notable changes follow Keep a Changelog and Semantic Versioning.
 
-## Unreleased
+## 2.0.2 - 2026-10-22
+
+### Changed
+
+- Publish the current source and documentation with a fresh immutable tag.
+- Build with Go 1.27.3 to address GO-2026-6809 in `crypto/x509`.
+  Consumers should use Go 1.27.3 or newer.
+
+## [Unreleased]
 
 ### Changed
 
@@ -14,16 +22,6 @@ All notable changes follow Keep a Changelog and Semantic Versioning.
   baselines, the selected-assurance workflow, `verification/package.mk`,
   the mutation-disposition inventory and the `.verification` evidence
   are removed.
-
-## 2.0.2 - 2026-10-22
-
-### Changed
-
-- Publish the current source and documentation with a fresh immutable tag.
-- Build with Go 1.27.3 to address GO-2026-6809 in `crypto/x509`.
-  Consumers should use Go 1.27.3 or newer.
-
-## [Unreleased]
 
 ### Documentation
 
