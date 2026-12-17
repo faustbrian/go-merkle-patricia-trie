@@ -170,13 +170,17 @@ and runtime overhead is not presented as trie performance.
 The explicit smoke matrix is:
 
 ```sh
-make -f verification/package.mk benchmark
+GOWORK=off go test -run '^$' -bench '^Benchmark' -benchmem -benchtime=100ms ./...
 ```
 
 The pinned Geth comparison is:
 
 ```sh
-make -f verification/package.mk benchmark-comparison
+GOMAXPROCS=1 GOWORK=off go test -run '^$' \
+  -bench '^BenchmarkComparableRawGetOwned$' -benchmem -benchtime=500ms -count=10 .
+GOMAXPROCS=1 GOWORK=off go test -modfile=go.interop.mod -tags=interoperability \
+  -run '^$' -bench '^BenchmarkComparableRawGetOwned$' -benchmem \
+  -benchtime=500ms -count=10 ./_interop
 ```
 
 To reproduce the release distributions:
